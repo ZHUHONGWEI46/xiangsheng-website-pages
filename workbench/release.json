@@ -1,6 +1,6 @@
 {
   "generatedBy": "xiangsheng-workbench-public",
-  "builtAt": "2026-11-17T10:25:37.378Z",
+  "builtAt": "2026-12-07T05:01:13.355Z",
   "files": [
     {
       "path": ".nojekyll",
@@ -8,7 +8,171 @@
     },
     {
       "path": "app.js",
-      "sha256": "8fe9a70de8e70f53e3f847e3ec56dbbeab3cd999c772f36236932da2f574f319"
+      "sha256": "b12999328b924c9186b40e08f5c0fca70ba73495b1117e72713b58ab970068e8"
+    },
+    {
+      "path": "data/oxidation/01.png",
+      "sha256": "6649d416f93d919212a8a5bcfdd01cc22e04e026f32da4325f9dbf4d4078a723"
+    },
+    {
+      "path": "data/oxidation/02.png",
+      "sha256": "1f0da3709f1bbc7f90524e514bf8438b30cc5ded3f15f02be16687d89572f0ae"
+    },
+    {
+      "path": "data/oxidation/03.png",
+      "sha256": "b7b8e6865f3672aee07ad67ab96a000be157794797cc87e4053691c9216eb8ff"
+    },
+    {
+      "path": "data/oxidation/04.png",
+      "sha256": "d7695aefe756f54b70addf05735427e2358f025ac98a4907d14d42eea4571006"
+    },
+    {
+      "path": "data/oxidation/05.png",
+      "sha256": "805a857bfd2df85c7eeda0f634b26c9892846f57c8bd62082e70d274f3def771"
+    },
+    {
+      "path": "data/oxidation/06.png",
+      "sha256": "02515ea8c89fb0558b3aa888bf1156a4b34eec47305129b4d589609856c9a6ef"
+    },
+    {
+      "path": "data/oxidation/07.png",
+      "sha256": "ed233b5c63832d8c3dd2258c5cff6ba371c453c389ae6aeb4b21edd77779f855"
+    },
+    {
+      "path": "data/oxidation/08.png",
+      "sha256": "3dc7d902856991a7be93f24335bb4294ad602ce7b3465b8fbfd182d7376ec000"
+    },
+    {
+      "path": "data/oxidation/09.png",
+      "sha256": "7fbbb81d3ec1fa15f63d0977d8a924b3337c2e462eace04eef5cc0ef60989774"
+    },
+    {
+      "path": "data/oxidation/10.png",
+      "sha256": "91239b052c91d482cba58983e7e174c37f93a226fb04b52673154dc93ac72331"
+    },
+    {
+      "path": "data/oxidation/11.png",
+      "sha256": "74cc519bb11f71f876fbc5bdefb34677d02a931dc3a6628632790e16e1985931"
+    },
+    {
+      "path": "data/oxidation/12.png",
+      "sha256": "13a1e3eefa5c1b1e461bcb434e8fab9336dc25a83a2070456a920263cc6afda1"
+    },
+    {
+      "path": "data/oxidation/13.png",
+      "sha256": "8fd62b1f07fa361fe492bbb5b715016b65a0c8e58acca6defeee140f6ed2ea16"
+    },
+    {
+      "path": "data/oxidation/14.png",
+      "sha256": "52bad40da7613b631aba14f620c7a028c631f1ce2a01d36d24b27344d685c576"
+    },
+    {
+      "path": "data/oxidation/15.png",
+      "sha256": "9bb1fbb8b92de721a0da6998d3d12951c44a1737bde887a581e10745c6f9bfb7"
+    },
+    {
+      "path": "data/oxidation/16.png",
+      "sha256": "1ee30dd598b6721e1ee62a155cb03088d6d8ddf907a51aacce25d348500c666f"
+    },
+    {
+      "path": "data/oxidation/17.png",
+      "sha256": "bf3ca2fc87b879a46a0c8bf6ae3f901759744c9c5616c5563da445082ff1ae82"
+    },
+    {
+      "path": "data/oxidation/18.png",
+      "sha256": "6d80167a6925905e2969da72f5c4932fe766824936086af15dfa3731302439dc"
+    },
+    {
+      "path": "data/oxidation/19.png",
+      "sha256": "5fed9ab4c03c661676243c7a520eff2806e00307ac9fa7d7e3bdf1fc967fd15d"
+    },
+    {
+      "path": "data/oxidation/20.png",
+      "sha256": "34e4acbbcd031e3c8ba65572707a781ae5ffeed709ff770c7899812f6a0ef784"
+    },
+    {
+      "path": "data/oxidation/21.png",
+      "sha256": "555ef3f6f46bc97f5c62d370417b0a7f39540226a904209f1bad1c3ecb1c1394"
+    },
+    {
+      "path": "data/oxidation/22.png",
+      "sha256": "2e443be31caf585a4fcb502e1efd0c2aa365b1531ac24eb9334033797ce31f5a"
+    },
+    {
+      "path": "data/oxidation/23.png",
+      "sha256": "c9e5bc91988171720e9eb1465b88a8b8e0b76398d67f6a5abe5067379be3c6af"
+    },
+    {
+      "path": "data/oxidation/24.png",
+      "sha256": "fc0c8271a8f94a5537682d3d77f65bbbf669803ea4302e0e1f3ceeaa9bfff8e4"
+    },
+    {
+      "path": "data/oxidation/25.png",
+      "sha256": "688534c047e4695acefa8205be2d1109f5c06e7b40d851d594535d4815cadbfb"
+    },
+    {
+      "path": "data/oxidation/26.png",
+      "sha256": "9a9b666bde07da73f366abbd6e406384fe4b715240011ed47076b36ac9fbb76f"
+    },
+    {
+      "path": "data/oxidation/27.png",
+      "sha256": "cabeea95d8c09af30a21fcf3ee0872b9f86a5fbe800139e5c4e976e6e811f66b"
+    },
+    {
+      "path": "data/oxidation/28.png",
+      "sha256": "004ba32edb1682ee0481162f9a110edc05366e60eb97882458ae7254d29f4b70"
+    },
+    {
+      "path": "data/oxidation/29.png",
+      "sha256": "5f1c47304f2790218ff6917c7a59b42337401e63dda5074bb8fbcfe45e9fd5fd"
+    },
+    {
+      "path": "data/oxidation/30.png",
+      "sha256": "9159c3865925cc5c33120a35335f7f24779a69f693537947822866f05423853c"
+    },
+    {
+      "path": "data/oxidation/31.png",
+      "sha256": "234a8719d47b2d7418417619c6d57cce33684e6e3b3a990572f25cb7fc10ca8e"
+    },
+    {
+      "path": "data/oxidation/32.png",
+      "sha256": "a50d89fd67151840913c35de2321567d887763191da6e48ddc3150ff32644fcf"
+    },
+    {
+      "path": "data/oxidation/33.png",
+      "sha256": "14e51cdf6217251a34cc7e0c36cabb610b6cf80e1062102c288a35726c3c9a66"
+    },
+    {
+      "path": "data/oxidation/34.png",
+      "sha256": "4aa30b9fd1bfc32a8cab8778c2f84ec4c763d9768096579435140521be5dd024"
+    },
+    {
+      "path": "data/oxidation/35.png",
+      "sha256": "fe4d5e757d799e7b6e0ff2660e62d8739dbd4339e52e492e353438981f7f5523"
+    },
+    {
+      "path": "data/oxidation/36.png",
+      "sha256": "8e6a5ef1a90ec4fbd6445ba50b941182eac4529aaf3536c72a08bbcff11c59b3"
+    },
+    {
+      "path": "data/oxidation/37.png",
+      "sha256": "bfb44160dbb218e86dc7cd26ecce3947ff762acc1e1593909f43a3edbaf3bc13"
+    },
+    {
+      "path": "data/oxidation/38.png",
+      "sha256": "8bc792fcfe9b7283b541d84b4fd5f894e818d9f6896bb50e3c4a24c39a5a881d"
+    },
+    {
+      "path": "data/oxidation/39.png",
+      "sha256": "30ae8c0efc897035151c31735bd2a62d78e6abdc0f1952a6020f0148841d36b8"
+    },
+    {
+      "path": "data/oxidation/40.png",
+      "sha256": "1b34c1006efbcfb6cea50a8b1846e5999f5e0db3d4bf7e6e73e9bc2309d77b60"
+    },
+    {
+      "path": "data/oxidation/atlas-data.json",
+      "sha256": "931df106819d4461982f6fca6b480b4185c28118cc31d4feea9169d622eded6e"
     },
     {
       "path": "dataset.json",
@@ -171,6 +335,10 @@
       "sha256": "b835de8a54b82e9efc9a15fbee9b95de55ad604e309fe013a25a547da1bdb7ae"
     },
     {
+      "path": "icons/navigation/oxidation.svg",
+      "sha256": "3e9eb8dbd6917936e18b03fa04fedcd9f1c9694e17da19b3675f430ed1e309e3"
+    },
+    {
       "path": "icons/navigation/plans.svg",
       "sha256": "0cd0abdfb3fb2b3f24cf32f3c5f15740fd6c8a5b493a700b00e8f19c0048f77c"
     },
@@ -188,7 +356,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "bc91cb8841b6632f179604b9d8f982348a6d09430708aed210446f92d5db7d4d"
+      "sha256": "6813fe52823fdfa3e3156e2267fbc2ca64a0ef35054aef74d086c06350b6f65a"
     },
     {
       "path": "processed-package.json",
@@ -245,6 +413,10 @@
     {
       "path": "styles/overview.css",
       "sha256": "872e2a0b6dab92c8b28805968e2f5834384a90003fc8333582dacf85da58640f"
+    },
+    {
+      "path": "styles/oxidation-cases.css",
+      "sha256": "b4c60fb24cf64176d5c564e72a0329ec722009a94132a42142cd2179ffc709a7"
     },
     {
       "path": "styles/periodic-table.css",
@@ -316,7 +488,7 @@
     },
     {
       "path": "styles/workspace-rebuild.css",
-      "sha256": "4d15a544711786b6f78e2acd09c9c0f629ca2aab117d260c949ba33114a104d0"
+      "sha256": "70fbcafb39f739f0da14ff2e45f9eb77f144a551c3d1c1ec443167974ad546f2"
     },
     {
       "path": "styles.css",
