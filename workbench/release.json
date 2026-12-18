@@ -1,6 +1,6 @@
 {
   "generatedBy": "xiangsheng-workbench-public",
-  "builtAt": "2026-12-08T01:50:59.139Z",
+  "builtAt": "2026-12-18T10:00:57.230Z",
   "files": [
     {
       "path": ".nojekyll",
@@ -8,7 +8,23 @@
     },
     {
       "path": "app.js",
-      "sha256": "b12999328b924c9186b40e08f5c0fca70ba73495b1117e72713b58ab970068e8"
+      "sha256": "53e158b4351081ec905b4ef77dbae71d4bda50a30d9715e0de4b66bc5f8f1235"
+    },
+    {
+      "path": "chunk-ES2AAWGE.js",
+      "sha256": "a3b9e6eefe9f350e6768997173307437a0298c3f9221ad5a4a4b6f3980364309"
+    },
+    {
+      "path": "chunk-KQTDM5AW.js",
+      "sha256": "b2c054709b51cd799f2f4a568bf490987c199d90146c082a7da9dc64707b4759"
+    },
+    {
+      "path": "chunk-QTACDOQZ.js",
+      "sha256": "b3b4bcfbe2e57c90459146acee5daa77d60d6e4167b598f871df7b66fa6af941"
+    },
+    {
+      "path": "chunk-XYEWLFHI.js",
+      "sha256": "f1ceedace42680b1b02c37259facafd30a04eefe5b473e2078dac88803269ba6"
     },
     {
       "path": "data/oxidation/01.png",
@@ -356,143 +372,15 @@
     },
     {
       "path": "index.html",
-      "sha256": "1b1df460bbde440c7fb856659f5aa8d7ab3372de9616c0e006df535109f60608"
+      "sha256": "580641dfa4aeb27faadce0b339789cb687ac3fede11a11c5e34393e025b3a523"
     },
     {
       "path": "processed-package.json",
       "sha256": "c5d4d6e2dfc49933bdd94b5b159cc5e44711c6dfafbae2d771bd7d63f54c25b2"
     },
     {
-      "path": "styles/base.css",
-      "sha256": "6dffa6d25c6b082c237efb950533a6dde223592238539500b46c70dde26dfc69"
-    },
-    {
-      "path": "styles/capabilities.css",
-      "sha256": "50e0c2be1b681be9e9146fd201be077e65795708b43d7577eec9f84e8a5d0fab"
-    },
-    {
-      "path": "styles/capability-art.css",
-      "sha256": "4d7fbbc1b71929b1062eadfd125b7db0153da00ba2feb285b1742dd433a7c399"
-    },
-    {
-      "path": "styles/capability-blueprint.css",
-      "sha256": "f3b7e868874110df25e362358d51c0d1c8b8e28b601542c3724e7469a7baac38"
-    },
-    {
-      "path": "styles/capability-editorial.css",
-      "sha256": "36be8c59130baf30006901975539df6a419d21c95ac0a7e65d775dbab5c8ce0a"
-    },
-    {
-      "path": "styles/capability-story.css",
-      "sha256": "e17e5e6bf9539f771a0da05ac0326f3d4da29428f1fb9b108543c2f10dc19117"
-    },
-    {
-      "path": "styles/chart-mode-switch.css",
-      "sha256": "0155d7625aaf8c6a5b3410aeec06e1b8f9440dcef565ced85a53cc384c5edb49"
-    },
-    {
-      "path": "styles/data-row-states.css",
-      "sha256": "e29649b112ec4bb6bdd8488de5624daa1d8d128a55dedd528c910edabe674c9a"
-    },
-    {
-      "path": "styles/import.css",
-      "sha256": "f327d030b6fc04e6946208633f411f625205444b1c66b7bc5a366ebd4195156f"
-    },
-    {
-      "path": "styles/navigation-icons.css",
-      "sha256": "4178b5e991c622f8e1d1c50a921ab2f67fac677074d855b7582dc0d52717e2a7"
-    },
-    {
-      "path": "styles/navigation.css",
-      "sha256": "9356e39ebbf021a15d6359d5efcbb446d8ff5e8da8f7f916fac693032776d42e"
-    },
-    {
-      "path": "styles/overview-dashboard.css",
-      "sha256": "0590b45f5450182d97ab3f0616eeb2cc7099d3df9edab0c5a5e3342ab3639961"
-    },
-    {
-      "path": "styles/overview.css",
-      "sha256": "872e2a0b6dab92c8b28805968e2f5834384a90003fc8333582dacf85da58640f"
-    },
-    {
-      "path": "styles/oxidation-cases.css",
-      "sha256": "b4c60fb24cf64176d5c564e72a0329ec722009a94132a42142cd2179ffc709a7"
-    },
-    {
-      "path": "styles/periodic-table.css",
-      "sha256": "8709a54deebeb572fbbf808abba5a2be78cad6f2d709b687debe341ebdf9f8b8"
-    },
-    {
-      "path": "styles/reaction-energy.css",
-      "sha256": "27ea809020f1db2e08fac5d9176efad2ee227e5ab8e3886eb8c3db46546bf626"
-    },
-    {
-      "path": "styles/record-source.css",
-      "sha256": "064c3e469004f503ffc52f170352060908c56b2c4f21dd692c87dec30b67d1f5"
-    },
-    {
-      "path": "styles/research-suite.css",
-      "sha256": "193e67dd847991ba2ac8c7d1b539deab23fe90e82f7d3bc9417272146a554598"
-    },
-    {
-      "path": "styles/research.css",
-      "sha256": "db601acbaf9f7047933bb276bd27ec1a1974d36b41d820490b63ac8b20c52d9d"
-    },
-    {
-      "path": "styles/responsive.css",
-      "sha256": "4024fd2d00917f6d4e460110ce25990cf514c31646292d6508fa6d26ed411ed2"
-    },
-    {
-      "path": "styles/studio-instrument.css",
-      "sha256": "d8d92e99a649e7e293c18270fe076163cc479999a993a19d4f1bbe54e43322ff"
-    },
-    {
-      "path": "styles/studio-uiverse.css",
-      "sha256": "cf11a060f856ddea0e8d0448a64730fc9522535328128fb528557c7840e81fd3"
-    },
-    {
-      "path": "styles/studio.css",
-      "sha256": "e692d3d7a7a8c8704fc9e57c6d4ad45d4e1ae96f3d1bcfb4356eabb0415f8360"
-    },
-    {
-      "path": "styles/workbench.css",
-      "sha256": "f81e037ef6c29b8f793004508ac24a5975228b8d858b88cfc1beb0982455bf73"
-    },
-    {
-      "path": "styles/workspace-ambient.css",
-      "sha256": "fd828d1a92e7e5e3f2cbb03949a16bb4b61a31b99b2d3edc561f483ad2955302"
-    },
-    {
-      "path": "styles/workspace-chrome.css",
-      "sha256": "23fae19e266c434f2bc9ef3a2bd29a2ce05d0e527f08e021067d78e96c186292"
-    },
-    {
-      "path": "styles/workspace-expanded-header.css",
-      "sha256": "507371ed7e519fa370902ec135ee09abf211f99796dd594dc74561d729416370"
-    },
-    {
-      "path": "styles/workspace-fields.css",
-      "sha256": "fc6ce1ac1b87d7d71cc998edba9ee673dd085f1c3aa2a5e3caeccbc423173eba"
-    },
-    {
-      "path": "styles/workspace-graphite.css",
-      "sha256": "0b06225564d7965ee6cfdc8c3aca4e6ec2c74d755a3ad39ae0577a2b3233e474"
-    },
-    {
-      "path": "styles/workspace-interactions.css",
-      "sha256": "2200dad28894eef98d6ee5f4bc8bccad8b54946182396e740c91524fb204ad67"
-    },
-    {
-      "path": "styles/workspace-light.css",
-      "sha256": "480b64df5ae7e8b5724fdd36e5e03d3dffac40a765af6534622af00da13b17d2"
-    },
-    {
-      "path": "styles/workspace-rebuild.css",
-      "sha256": "70fbcafb39f739f0da14ff2e45f9eb77f144a551c3d1c1ec443167974ad546f2"
-    },
-    {
-      "path": "styles.css",
-      "sha256": "6b9fde62e9f92e069a6283a745f72d7c838762cd6d95c46e4d9cdcd93d5d2ae2"
+      "path": "styles/workspace.css",
+      "sha256": "4eb25215e8c5d59e379388a6adea355c4dfd43abf2a9b0d82a6cf2270924f8f4"
     },
     {
       "path": "templates/fdca-import-template.xlsx",
@@ -541,10 +429,6 @@
     {
       "path": "vendor/data-figures/LICENSE-zrender.txt",
       "sha256": "a681e9d183c72b4af4856935893805eb48c08f0f5a3f260203db7444c20fb98a"
-    },
-    {
-      "path": "vendor/data-figures/index.css",
-      "sha256": "2f506693aebde33b1b0172413530a171ec82162b0e4749f2e4bb8083f9038b29"
     },
     {
       "path": "vendor/heroui/LICENSE",
